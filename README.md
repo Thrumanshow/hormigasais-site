@@ -109,4 +109,4 @@ Este documento complementa la especificación técnica, la política de segurida
 ## Licencia
 
 Sitio (wrapper, PWA y assets): **Apache-2.0** — © 2025 Cristhiam Leonardo Hernández Quiñonez (HormigasAIS).
-Especificación LBH (`docs/lbh/lbh-spec`, submódulo): **CC BY 4.0 + MESENTERY v1.0**.
+Especificación LBH (`docs/lbh/lbh-spec`, submódulo): **CC BY-NC-ND 4.0 + MESENTERY v2.0**.
