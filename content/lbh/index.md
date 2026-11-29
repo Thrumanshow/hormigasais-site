@@ -6,7 +6,7 @@ description: "Lenguaje Binario HormigasAIS — Especificación técnica formal y
 date: 2026-01-18
 version: "v1.0.0 - Sello de Oro 8d5420b"
 author: "Cristhiam Leonardo Hernández Quiñonez (CLHQ)"
-license: "MESENTERY License v1.0 + CC BY 4.0"
+license: "CC BY-NC-ND 4.0 + MESENTERY License v2.0"
 ---
 
 # LBH Protocol Specification
@@ -51,9 +51,9 @@ Fuente canónica: `https://github.com/HormigasAIS/lbh-spec` (73 objetos, incrust
 
 ## Licencia y Atribución Legal
 
-**MESENTERY License v1.0 + CC BY 4.0**
+**CC BY-NC-ND 4.0 + MESENTERY License v2.0** (vigente desde 2026-11-28)
 
-You may: **Share** — copy and redistribute the material in any medium or format. **Adapt** — remix, transform, and build upon the material for any purpose, including commercial use.
+You may (under CC BY-NC-ND 4.0, non-commercial, unmodified, with attribution): **Share** — copy and redistribute the material in any medium or format. Commercial use and modified derivatives are not permitted without a separate written agreement.
 
 Under the following condition:
 **Attribution — You must give appropriate credit to the original authorship, reference the LBH protocol name, and include the DOI when applicable.**
